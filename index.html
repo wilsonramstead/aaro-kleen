@@ -1,0 +1,688 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaro Kleen Maid Services | House Cleaning in Clearwater, FL</title>
+<meta name="description" content="Trusted home cleaning in Clearwater &amp; Pinellas County — recurring (weekly or twice-monthly), deep cleans, and move-in/move-out. Rated a perfect 5.0 on Google across 89 reviews. Text or call for a quote.">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aaro Kleen Maid Services">
+<meta property="og:title" content="Aaro Kleen Maid Services | Clearwater, FL">
+<meta property="og:description" content="Home cleaning Clearwater has trusted for over a decade — recurring, deep, and move-in/move-out cleans across Pinellas County. A perfect 5.0 on Google, 89 reviews.">
+<meta property="og:url" content="https://wilsonramstead.github.io/aaro-kleen/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aaro Kleen Maid Services | Clearwater, FL">
+<meta name="twitter:description" content="Trusted home cleaning across Clearwater &amp; Pinellas County. A perfect 5.0 on Google, 89 reviews. Text or call for a quote.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80&auto=format&fit=crop">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#1e2b25;          /* deep pine text */
+    --ink-soft:#4c5a52;     /* muted body */
+    --euc:#3f7d6a;          /* brand eucalyptus (icons, accents, fills) */
+    --euc-deep:#265246;     /* darker eucalyptus for text/buttons on light */
+    --euc-mid:#4f8b76;
+    --sage:#8caf9f;         /* soft sage */
+    --mist:#e6efe9;         /* pale sage mist */
+    --mist-2:#eff4ef;
+    --linen:#f7f5ee;        /* warm fresh linen off-white */
+    --paper:#ffffff;
+    --line:#e0e8e0;
+    --line-soft:#eef2ec;
+    --shadow:0 22px 55px -28px rgba(30,43,37,.34);
+    --shadow-sm:0 10px 28px -18px rgba(30,43,37,.42);
+    --radius:14px;
+    --radius-lg:22px;
+    --maxw:1150px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Urbanist",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--linen);
+    line-height:1.68;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;line-height:1.14;margin:0;font-weight:600}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:22px;padding-right:22px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,245,238,.88);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;flex:1}
+  .mark{
+    flex:0 0 auto;width:44px;height:44px;border-radius:13px;
+    background:linear-gradient(150deg,var(--euc-mid),var(--euc-deep));
+    display:grid;place-items:center;box-shadow:var(--shadow-sm);
+  }
+  .mark svg{width:24px;height:24px}
+  .brand-txt{min-width:0}
+  .brand-name{
+    font-family:"Playfair Display",serif;font-weight:600;font-size:1.16rem;color:var(--ink);
+    line-height:1.12;white-space:normal;overflow-wrap:break-word;letter-spacing:.01em;
+  }
+  .brand-sub{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--euc-deep);font-weight:600;margin-top:3px;font-family:"Urbanist",sans-serif}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:"Urbanist",sans-serif;font-weight:600;font-size:1rem;
+    padding:13px 22px;border-radius:999px;cursor:pointer;border:1.6px solid transparent;
+    transition:transform .15s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease;white-space:nowrap;
+  }
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+  .btn-solid{background:var(--euc-deep);color:#fff;box-shadow:0 14px 28px -16px rgba(38,82,70,.9)}
+  .btn-solid:hover{transform:translateY(-2px);box-shadow:0 18px 32px -14px rgba(38,82,70,.95);background:#1f463b}
+  .btn-euc{background:var(--euc);color:#fff;box-shadow:0 14px 28px -16px rgba(63,125,106,.9)}
+  .btn-euc:hover{transform:translateY(-2px);background:var(--euc-deep)}
+  .btn-ghost{background:var(--paper);color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--euc);color:var(--euc-deep);transform:translateY(-2px)}
+  .btn-lg{padding:16px 30px;font-size:1.05rem}
+
+  .header-call{flex:0 0 auto}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding-top:60px;padding-bottom:66px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center}
+  .hero-copy{min-width:0}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;font-family:"Urbanist",sans-serif;font-weight:600;
+    font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--euc-deep);
+    background:var(--mist);border:1px solid #d4e4da;padding:7px 15px;border-radius:999px;
+  }
+  .eyebrow svg{width:15px;height:15px}
+  .hero h1{font-size:clamp(2.5rem,5.6vw,4.2rem);font-weight:600;margin-top:22px;letter-spacing:-.015em}
+  .hero h1 .hl{font-style:italic;color:var(--euc-deep)}
+  .hero .lede{font-size:1.15rem;color:var(--ink-soft);margin-top:22px;max-width:34em}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .hero-note{margin-top:20px;font-size:.94rem;color:var(--ink-soft);display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .hero-note svg{width:17px;height:17px;color:var(--euc);flex:0 0 auto}
+
+  .stars{color:#d8a63a;letter-spacing:1.5px;font-size:1.02rem}
+  .rating-pill{
+    display:inline-flex;align-items:center;gap:13px;background:var(--paper);border:1px solid var(--line);
+    border-radius:999px;padding:9px 20px 9px 15px;box-shadow:var(--shadow-sm);margin-top:28px;
+  }
+  .rating-pill .num{font-family:"Playfair Display",serif;font-weight:700;font-size:1.3rem;line-height:1;color:var(--ink)}
+  .rating-pill .g{font-weight:600;color:var(--ink)}
+  .rating-pill .sub{font-size:.86rem;color:var(--ink-soft)}
+  .rating-pill .divider{width:1px;height:26px;background:var(--line)}
+
+  .hero-media{position:relative;min-width:0}
+  .hero-media .frame{
+    border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);
+    border:7px solid var(--paper);
+  }
+  .hero-media img{width:100%;height:min(560px,62vh);object-fit:cover}
+  .hero-badge{
+    position:absolute;left:-16px;bottom:26px;background:var(--paper);border-radius:16px;
+    padding:15px 20px;box-shadow:var(--shadow);border:1px solid var(--line);
+    display:flex;align-items:center;gap:13px;max-width:78%;
+  }
+  .hero-badge .ic{width:46px;height:46px;border-radius:12px;background:var(--mist);display:grid;place-items:center;flex:0 0 auto}
+  .hero-badge .ic svg{width:24px;height:24px;color:var(--euc-deep)}
+  .hero-badge b{font-family:"Playfair Display",serif;font-size:1.02rem;display:block;line-height:1.2}
+  .hero-badge span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--ink)}
+  .trust .wrap{padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;gap:14px 42px;justify-content:center;align-items:center}
+  .trust-item{display:flex;align-items:center;gap:11px;font-size:.98rem;color:#dfe7e0}
+  .trust-item svg{width:20px;height:20px;color:var(--sage);flex:0 0 auto}
+  .trust-item b{font-family:"Urbanist",sans-serif;font-weight:700;color:#fff}
+
+  /* ---------- Sections ---------- */
+  section{position:relative}
+  .band{padding-top:86px;padding-bottom:86px}
+  .band-mist{background:var(--mist-2)}
+  .band-paper{background:var(--paper)}
+  .sec-head{max-width:660px;margin:0 auto 52px;text-align:center}
+  .sec-head .eyebrow{margin-bottom:16px}
+  .sec-head h2{font-size:clamp(2rem,3.8vw,2.9rem);font-weight:600;letter-spacing:-.01em}
+  .sec-head p{color:var(--ink-soft);margin-top:16px;font-size:1.08rem}
+
+  /* Services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;
+    box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease;min-width:0;position:relative;
+  }
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .svc .ic{
+    width:54px;height:54px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;
+    background:var(--mist);border:1px solid #d6e5db;
+  }
+  .svc .ic svg{width:27px;height:27px;color:var(--euc-deep)}
+  .svc h3{font-size:1.32rem;font-weight:600;margin-bottom:9px}
+  .svc p{color:var(--ink-soft);font-size:.98rem}
+  .svc .tag{display:inline-block;margin-top:14px;font-family:"Urbanist",sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--euc-deep);background:var(--mist);border-radius:999px;padding:4px 12px}
+
+  /* Feature / story + process */
+  .feature{display:grid;grid-template-columns:.96fr 1.04fr;gap:56px;align-items:center}
+  .feature-media{position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);border:7px solid var(--paper);min-width:0}
+  .feature-media img{width:100%;height:min(520px,60vh);object-fit:cover}
+  .feature-copy{min-width:0}
+  .feature-copy h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:600;letter-spacing:-.01em}
+  .feature-copy .eyebrow{margin-bottom:15px}
+  .feature-copy .lede{color:var(--ink-soft);margin-top:16px;font-size:1.06rem}
+  .steps{margin-top:28px;display:flex;flex-direction:column;gap:18px}
+  .step{display:flex;gap:16px;align-items:flex-start}
+  .step .n{
+    flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--euc-deep);color:#fff;
+    font-family:"Playfair Display",serif;font-weight:700;display:grid;place-items:center;font-size:1.05rem;
+  }
+  .step h4{font-family:"Playfair Display",serif;font-size:1.16rem;font-weight:600;margin-bottom:3px}
+  .step p{color:var(--ink-soft);font-size:.97rem}
+
+  .pullquote{
+    margin-top:26px;border-left:3px solid var(--euc);padding:6px 0 6px 20px;
+    font-family:"Playfair Display",serif;font-style:italic;font-size:1.18rem;color:var(--ink);line-height:1.5;
+  }
+  .pullquote cite{display:block;margin-top:8px;font-family:"Urbanist",sans-serif;font-style:normal;font-size:.86rem;font-weight:600;color:var(--euc-deep);letter-spacing:.02em}
+
+  /* Gallery */
+  .gallery-note{text-align:center;font-size:.86rem;color:var(--ink-soft);margin-top:26px;font-style:italic}
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .gal figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);position:relative;min-width:0;background:var(--paper)}
+  .gal img{width:100%;height:240px;object-fit:cover;transition:transform .5s ease}
+  .gal figure:hover img{transform:scale(1.05)}
+  .gal figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:28px 16px 13px;color:#fff;font-size:.92rem;
+    font-family:"Playfair Display",serif;font-weight:600;
+    background:linear-gradient(to top,rgba(20,32,27,.82),rgba(20,32,27,0));
+  }
+
+  /* Testimonials */
+  .tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:920px;margin:0 auto}
+  .tcard{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;
+    box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:14px;min-width:0;
+  }
+  .tcard .stars{font-size:1rem}
+  .tcard blockquote{margin:0;font-family:"Playfair Display",serif;font-size:1.1rem;color:var(--ink);line-height:1.56;font-weight:500}
+  .tcard .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+  .tcard .av{
+    width:44px;height:44px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+    font-family:"Playfair Display",serif;font-weight:700;color:#fff;font-size:1.05rem;background:var(--euc);
+  }
+  .tcard .who b{font-family:"Urbanist",sans-serif;font-weight:700;display:block;font-size:.98rem}
+  .tcard .who span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* Area / contact */
+  .area{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .area h2{font-family:"Playfair Display",serif;font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:600;margin-top:15px;letter-spacing:-.01em}
+  .area .lede{color:var(--ink-soft);margin-top:16px;font-size:1.06rem}
+  .area-list{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:11px}
+  .area-list li{display:flex;align-items:center;gap:9px;font-size:.98rem;color:var(--ink-soft)}
+  .area-list svg{width:16px;height:16px;color:var(--euc);flex:0 0 auto}
+  .area-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-sm);min-width:0}
+  .area-card h3{font-size:1.4rem;margin-bottom:20px;font-weight:600}
+  .contact-line{display:flex;align-items:flex-start;gap:13px;margin-bottom:18px}
+  .contact-line svg{width:21px;height:21px;color:var(--euc);flex:0 0 auto;margin-top:3px}
+  .contact-line b{font-family:"Urbanist",sans-serif;font-weight:700;display:block;font-size:.98rem}
+  .contact-line span,.contact-line a{color:var(--ink-soft);font-size:.98rem}
+  .contact-line a:hover{color:var(--euc-deep)}
+
+  /* CTA band */
+  .cta{
+    background:linear-gradient(140deg,var(--euc-deep),var(--euc));color:#fff;border-radius:var(--radius-lg);
+    padding:58px 40px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .cta::before,.cta::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+  .cta::before{width:300px;height:300px;top:-130px;right:-70px}
+  .cta::after{width:210px;height:210px;bottom:-110px;left:-50px}
+  .cta h2{font-size:clamp(1.9rem,3.8vw,2.8rem);font-weight:600;position:relative}
+  .cta p{margin-top:14px;font-size:1.1rem;color:rgba(255,255,255,.92);position:relative;max-width:36em;margin-left:auto;margin-right:auto}
+  .cta-btns{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:30px;position:relative}
+  .cta .btn-solid{background:#fff;color:var(--euc-deep)}
+  .cta .btn-solid:hover{background:#eef4ef}
+  .cta .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+  .cta .btn-ghost:hover{background:rgba(255,255,255,.18);border-color:#fff;color:#fff}
+
+  /* Footer */
+  footer{background:var(--ink);color:#b8c6bd;padding-top:56px;padding-bottom:30px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:38px}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .foot-brand .brand-name{color:#fff}
+  .foot-brand .brand-sub{color:var(--sage)}
+  footer p{font-size:.94rem;line-height:1.7}
+  footer h4{font-family:"Urbanist",sans-serif;color:#fff;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:15px;font-weight:700}
+  .foot-links{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+  .foot-links a{color:#b8c6bd;font-size:.95rem;display:inline-flex;align-items:center;gap:9px}
+  .foot-links a:hover{color:#fff}
+  .foot-links svg{width:16px;height:16px;color:var(--sage);flex:0 0 auto}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;font-size:.85rem;color:#829a8b}
+  .foot-bottom a{color:#b8c6bd;text-decoration:underline;text-underline-offset:2px}
+  .foot-bottom a:hover{color:#fff}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  :focus-visible{outline:3px solid var(--euc);outline-offset:3px;border-radius:6px}
+
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:38px}
+    .hero-media{order:-1}
+    .hero-media img{height:min(420px,52vh)}
+    .feature{grid-template-columns:1fr;gap:34px}
+    .feature-media{order:-1}
+    .area{grid-template-columns:1fr;gap:30px}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .gal{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+    .foot-brand{grid-column:1/-1}
+  }
+  @media (max-width:620px){
+    body{font-size:16px}
+    .band{padding-top:62px;padding-bottom:62px}
+    .brand-name{font-size:1rem;line-height:1.2;max-width:11em}
+    .header-call .btn{padding:11px 15px}
+    .svc-grid{grid-template-columns:1fr}
+    .tgrid{grid-template-columns:1fr}
+    .area-list{grid-template-columns:1fr}
+    .gal{grid-template-columns:1fr 1fr;gap:12px}
+    .gal img{height:150px}
+    .cta{padding:44px 24px}
+    .hero-badge{left:0;max-width:84%}
+    .foot-grid{grid-template-columns:1fr}
+    .foot-bottom{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+      </div>
+      <div class="brand-txt">
+        <div class="brand-name">Aaro Kleen Maid Services</div>
+        <div class="brand-sub">Clearwater, FL</div>
+      </div>
+    </div>
+    <div class="header-call">
+      <a class="btn btn-solid" href="tel:+17275015343" aria-label="Call Aaro Kleen Maid Services at (727) 501-5343">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>(727)&nbsp;501-5343</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Home cleaning · Clearwater &amp; Pinellas County
+        </span>
+        <h1>The maid service Clearwater has <span class="hl">trusted for a decade</span>.</h1>
+        <p class="lede">Aaro Kleen keeps homes across Pinellas County genuinely clean — recurring visits, top-to-bottom deep cleans, and move-in/move-out. The same careful team, the same spotless result, year after year.</p>
+        <div class="hero-cta">
+          <a class="btn btn-euc btn-lg" href="sms:+17275015343">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Text for a quote
+          </a>
+          <a class="btn btn-ghost btn-lg" href="tel:+17275015343">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call us
+          </a>
+        </div>
+        <div class="rating-pill" role="img" aria-label="Rated a perfect 5.0 out of 5 stars from 89 Google reviews">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="num">5.0</span>
+          <span class="divider" aria-hidden="true"></span>
+          <span class="sub"><span class="g">Perfect on Google</span> · 89 reviews</span>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          Weekly or twice-monthly · One-time deep cleans · Locally owned
+        </p>
+      </div>
+      <div class="hero-media reveal">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1100&q=80&auto=format&fit=crop" alt="A bright, immaculate living room with a soft sage-green wall, a cream sofa and fresh plants" width="1100" height="734">
+        </div>
+        <div class="hero-badge">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <b>A decade of trust</b>
+            <span>Clients who&rsquo;ve stayed for years</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg><span>A perfect <b>5.0</b> Google rating</span></div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>89</b> five-star reviews</span></div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Trusted <b>over a decade</b> by repeat clients</span></div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Serving <b>Clearwater &amp; Pinellas</b></span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="band" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What we clean</span>
+        <h2>Cleaning that fits your home and your routine</h2>
+        <p>From steady upkeep to a full reset before you move in, choose the level of clean you need — every room handled with real, methodical care.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc reveal">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 3v6h-6"/><path d="M12 8v4l3 2"/></svg></div>
+          <h3>Recurring cleaning</h3>
+          <p>Weekly or twice-monthly visits that keep your home consistently fresh — the same dependable clean, on a schedule that fits your life.</p>
+          <span class="tag">Weekly · Twice-monthly</span>
+        </div>
+        <div class="svc reveal">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8L4 10l5.1 2.2L12 18l1.9-5.8L20 10l-6.1-1.2L12 3z"/><path d="M5 20h.01M19 20h.01"/></svg></div>
+          <h3>Deep cleaning</h3>
+          <p>A thorough top-to-bottom reset — baseboards, corners, fixtures and the spots that get skipped. Perfect for a seasonal refresh or a fresh start.</p>
+          <span class="tag">Top to bottom</span>
+        </div>
+        <div class="svc reveal">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+          <h3>Move-in / move-out</h3>
+          <p>Settling into a new place or handing back the keys? We clean out the old home or prep the new one so it&rsquo;s spotless and ready for the next chapter.</p>
+          <span class="tag">Turnover-ready</span>
+        </div>
+        <div class="svc reveal">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v3l2 2"/></svg></div>
+          <h3>Detail-work on request</h3>
+          <p>Have a list? We&rsquo;ll take the time to do all the little details you ask for — the extra touches clients tell us they notice every visit.</p>
+          <span class="tag">Your checklist</span>
+        </div>
+        <div class="svc reveal">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <h3>Room-by-room cleans</h3>
+          <p>Kitchens, bathrooms, living spaces and bedrooms — every room covered methodically so the whole home feels bright, fresh, and genuinely done.</p>
+          <span class="tag">Every room</span>
+        </div>
+        <div class="svc reveal">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <h3>Simple to book</h3>
+          <p>No long forms or phone tag. Send a text with your home and what you need, and we&rsquo;ll get you a quote and a spot on the calendar.</p>
+          <span class="tag">Text &amp; go</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE: DECADE OF TRUST + PROCESS -->
+  <section class="band band-mist">
+    <div class="wrap feature">
+      <div class="feature-media reveal">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=900&q=80&auto=format&fit=crop" alt="A calm, immaculate living room with a light sofa, natural textures and soft daylight" loading="lazy" width="900" height="600">
+      </div>
+      <div class="feature-copy reveal">
+        <span class="eyebrow">Why clients stay</span>
+        <h2>Clean once, and the trust takes care of itself</h2>
+        <p class="lede">A lot of our homes started with a single deep clean — a move-in, a busy season, a fresh start — and simply never stopped. Some clients have been with us for over ten years, because the clean is consistent and the team is one you get to know.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="n">1</div>
+            <div><h4>Tell us about your home</h4><p>Text a few details — size, rooms, and whether you&rsquo;d like a one-time deep clean or recurring visits.</p></div>
+          </div>
+          <div class="step">
+            <div class="n">2</div>
+            <div><h4>Get a quick quote</h4><p>We&rsquo;ll send pricing and find a time that works — simple and straightforward, no accounts or runaround.</p></div>
+          </div>
+          <div class="step">
+            <div class="n">3</div>
+            <div><h4>We make it spotless</h4><p>The team arrives ready to work and cleans every room top to bottom — fast, but never cutting corners.</p></div>
+          </div>
+          <div class="step">
+            <div class="n">4</div>
+            <div><h4>Keep it that way</h4><p>Loved it? Set a weekly or twice-monthly schedule and come home to the same fresh feeling every time.</p></div>
+          </div>
+        </div>
+        <blockquote class="pullquote">
+          &ldquo;I&rsquo;ve known the team for over a decade. Every single time was great.&rdquo;
+          <cite>— Jennifer N., Google review</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="band" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">The finished look</span>
+        <h2>The just-cleaned feeling, room by room</h2>
+        <p>Bright kitchens, fresh bathrooms, crisp linens and tidy living spaces — the kind of clean that makes a whole home feel lighter.</p>
+      </div>
+      <div class="gal">
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&q=80&auto=format&fit=crop" alt="A bright white kitchen with clean marble countertops and natural light" loading="lazy" width="600" height="400"><figcaption>Kitchens</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1638799869566-b17fa794c4de?w=600&q=80&auto=format&fit=crop" alt="A bright, clean white marble bathroom with a glass shower, a double wood vanity and a fresh orchid" loading="lazy" width="600" height="400"><figcaption>Bathrooms</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=600&q=80&auto=format&fit=crop" alt="A tidy, bright living room with light sofas, a white coffee table and large windows" loading="lazy" width="600" height="400"><figcaption>Living spaces</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80&auto=format&fit=crop" alt="A neatly made bed with crisp white linens and soft natural light" loading="lazy" width="600" height="400"><figcaption>Fresh linens</figcaption></figure>
+      </div>
+      <p class="gallery-note">Photos shown are examples of the fresh, detailed result we aim for — we&rsquo;ll feature real photos of our team&rsquo;s work here once the site is live.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="band band-mist" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">5.0 stars · 89 reviews</span>
+        <h2>What Pinellas homeowners say</h2>
+        <p>Straight from Google — real clients on the years, the detail, and the team.</p>
+      </div>
+      <div class="tgrid">
+        <div class="tcard reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <blockquote>&ldquo;I&rsquo;ve known the team for over a decade. They cleaned my home weekly for many years before I sold the house. Every single time was great.&rdquo;</blockquote>
+          <div class="who">
+            <div class="av" aria-hidden="true">J</div>
+            <div><b>Jennifer N.</b><span>Google review</span></div>
+          </div>
+        </div>
+        <div class="tcard reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <blockquote>&ldquo;She did a great deep clean when we moved in — now she cleans my home twice a month and always does a great job!&rdquo;</blockquote>
+          <div class="who">
+            <div class="av" style="background:var(--euc-deep)" aria-hidden="true">M</div>
+            <div><b>Maritza R.</b><span>Google review</span></div>
+          </div>
+        </div>
+        <div class="tcard reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <blockquote>&ldquo;Great and thorough job from their team. They took time to do all the little details we asked them to do. I&rsquo;d recommend them over and over.&rdquo;</blockquote>
+          <div class="who">
+            <div class="av" style="background:var(--sage);color:#1e2b25" aria-hidden="true">A</div>
+            <div><b>Alejandro A.</b><span>Google review</span></div>
+          </div>
+        </div>
+        <div class="tcard reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <blockquote>&ldquo;I was pleasantly surprised by how well and how quickly my house was cleaned.&rdquo;</blockquote>
+          <div class="who">
+            <div class="av" style="background:var(--euc-mid)" aria-hidden="true">A</div>
+            <div><b>Aurora</b><span>Google review</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA / CONTACT -->
+  <section class="band" id="area">
+    <div class="wrap area">
+      <div class="reveal">
+        <span class="eyebrow">Service area</span>
+        <h2>Proudly cleaning across Clearwater &amp; Pinellas County</h2>
+        <p class="lede">Based in Clearwater and serving homes throughout Pinellas County. If you&rsquo;re nearby and want a genuinely clean home, send a text — we&rsquo;ll let you know we&rsquo;ve got you covered.</p>
+        <ul class="area-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Clearwater</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Pinellas County</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Recurring &amp; one-time</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Homes &amp; apartments</li>
+        </ul>
+      </div>
+      <div class="area-card reveal">
+        <h3>Get in touch</h3>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div><b>Text or call</b><a href="tel:+17275015343">(727) 501-5343</a></div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><b>Location</b><span>25941 US Hwy 19 N, Unit 14702, Clearwater, FL 33763</span></div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+          <div><b>Google rating</b><span>A perfect 5.0 across 89 reviews</span></div>
+        </div>
+        <a class="btn btn-euc btn-lg" href="sms:+17275015343" style="width:100%;margin-top:8px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Text for a quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>Ready for a home that feels genuinely clean?</h2>
+        <p>Tell us what you need and we&rsquo;ll send a quick quote. Recurring, deep, or move-in/move-out — done right, every time.</p>
+        <div class="cta-btns">
+          <a class="btn btn-solid btn-lg" href="sms:+17275015343">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Text (727) 501-5343
+          </a>
+          <a class="btn btn-ghost btn-lg" href="tel:+17275015343">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call instead
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <div class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+          </div>
+          <div class="brand-txt">
+            <div class="brand-name">Aaro Kleen Maid Services</div>
+            <div class="brand-sub">Clearwater, FL</div>
+          </div>
+        </div>
+        <p>Trusted home cleaning for Clearwater &amp; Pinellas County — recurring upkeep, deep cleans, and move-in/move-out. Rated a perfect 5.0 across 89 Google reviews.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="foot-links">
+          <li><a href="#services">Recurring cleaning</a></li>
+          <li><a href="#services">Deep cleaning</a></li>
+          <li><a href="#services">Move-in / move-out</a></li>
+          <li><a href="#work">Room-by-room cleans</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="foot-links">
+          <li><a href="tel:+17275015343"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(727) 501-5343</a></li>
+          <li><a href="sms:+17275015343"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Text for a quote</a></li>
+          <li><a href="#area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Clearwater, FL 33763</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Aaro Kleen Maid Services LLC · Clearwater, FL</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HouseCleaningService",
+  "name":"Aaro Kleen Maid Services LLC",
+  "image":"https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80&auto=format&fit=crop",
+  "telephone":"+17275015343",
+  "url":"https://wilsonramstead.github.io/aaro-kleen/",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"25941 US Hwy 19 N, Unit 14702",
+    "addressLocality":"Clearwater",
+    "addressRegion":"FL",
+    "postalCode":"33763",
+    "addressCountry":"US"
+  },
+  "areaServed":[
+    {"@type":"City","name":"Clearwater"},
+    {"@type":"AdministrativeArea","name":"Pinellas County"}
+  ],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"5.0",
+    "reviewCount":"89"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Recurring home cleaning (weekly or twice-monthly)"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Deep cleaning"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Move-in / move-out cleaning"}}
+  ]
+}
+</script>
+
+<script>
+  (function(){
+    var els=document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in');});
+      return;
+    }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e);});
+  })();
+</script>
